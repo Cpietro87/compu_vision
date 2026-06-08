@@ -1,5 +1,5 @@
 
-Intalación de Python 3.11
+Intalación de Python 3.11 en linux
 
 sudo apt update
 sudo apt install software-properties-common -y
