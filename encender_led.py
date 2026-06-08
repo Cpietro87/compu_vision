@@ -3,6 +3,8 @@ import mediapipe as mp
 import serial
 import time
 
+# Nota: Asegúrate de tener instalado OpenCV, MediaPipe y pySerial:
+
 # CONEXION ARDUINO
 arduino = serial.Serial('/dev/ttyUSB0', 9600)
 time.sleep(2)
